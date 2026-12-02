@@ -3,6 +3,8 @@
 # Files or directories below are ignored
 .gitignore~
 
+*.DS_Store
+
 tutorial/data
 tutorial/images
 tutorial/models
