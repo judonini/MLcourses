@@ -1,0 +1,2 @@
+Solutions/2026-2027/data/creditcard.csv filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
